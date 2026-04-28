@@ -1,0 +1,43 @@
+[project]
+name = "ocr-bbox-poc"
+version = "0.1.0"
+description = "PoC for OCR Bounding Box Quality Benchmark"
+requires-python = ">=3.10"
+
+dependencies = [
+    # Core
+    "numpy",
+    "pandas",
+    "tqdm",
+
+    # Metrics
+    "rapidfuzz",
+    "scikit-learn",
+
+    # PDF processing
+    "pymupdf",
+    "pymupdf4llm",
+
+    # OCR engines
+    "paddleocr",
+    "paddlepaddle",
+
+    "pytesseract",
+    "opencv-python",
+
+    # utils
+    "matplotlib",
+    "seaborn",
+
+    # dataset / io
+    "pyyaml",
+    "jsonlines"
+]
+
+[tool.setuptools]
+packages = ["src"]
+
+
+
+
+
